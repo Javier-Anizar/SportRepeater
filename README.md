@@ -1,2 +1,9 @@
-# SportRepeater
-About Este programa en Python pide al usuario su deporte favorito y su edad, y luego imprime el nombre del deporte repetido tantas veces como el número ingresado, mostrando cómo se pueden combinar entradas de usuario y la multiplicación de cadenas.
+#3. Escribe un programa que le pida primero el nombre de su deporte 
+# favorito, posteriormente se le pide al usuario su edad. 
+# Muestra en pantalla el nombre del deporte el número de veces igual 
+# a la edad del usuario.
+
+print('Bienvenido ¿Quieres multiplicar palabras por un numero?')
+deporte = input('¿Cual es tu deporte favorito? ')
+edad = int(input('¿Cual es tu edad? '))
+print(deporte * edad)
